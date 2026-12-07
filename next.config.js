@@ -51,6 +51,23 @@ const nextConfig = {
         destination: '/blog/:slug',
         permanent: true,
       },
+      // Shortened slugs used in the December 2026 social batch (and getting
+      // real GA4 views) that don't match any post. Send them to the real posts.
+      {
+        source: '/blog/password-protect-notion-page',
+        destination: '/blog/how-to-password-protect-a-notion-page',
+        permanent: true,
+      },
+      {
+        source: '/blog/revoke-access-notion-link',
+        destination: '/blog/revoke-access-to-a-notion-link',
+        permanent: true,
+      },
+      {
+        source: '/blog/track-who-opened-notion-link',
+        destination: '/blog/how-to-track-who-opened-your-notion-link',
+        permanent: true,
+      },
     ];
   },
   async headers() {
