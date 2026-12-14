@@ -68,6 +68,16 @@ const nextConfig = {
         destination: '/blog/how-to-track-who-opened-your-notion-link',
         permanent: true,
       },
+      {
+        source: '/blog/share-notion-template-privately',
+        destination: '/blog/how-to-share-a-notion-template-privately',
+        permanent: true,
+      },
+      {
+        source: '/blog/expiry-notion-link',
+        destination: '/blog/how-to-set-an-expiry-date-on-a-notion-link',
+        permanent: true,
+      },
     ];
   },
   async headers() {
