@@ -28,6 +28,7 @@ const CommonLayout = ({ title, description, children }: CommonLayoutProps): JSX.
           <Typography
             fontWeight={700}
             variant="h4"
+            component="h1"
             color={theme.palette.mode === ThemeMode.light ? 'primary.main' : 'common.white'}
             display="inline-block"
             maxWidth="50rem"
